@@ -1,3 +1,5 @@
-Instalando apache.
+Relatório feito para a matéria de Redes de Computadores II do Instituto Federal do Maranhão
 
-(https://1drv.ms/i/s!Au8R7dgZWMVpnTHQgNxBaTQJa3sB?e=IwhfG5)
+- Configurações principais e seus arquivos
+- Locais de logs e prints de testes de logs
+- Telas, prints instalação, detalhes de configurações e etc
